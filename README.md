@@ -1,38 +1,33 @@
-# Work Day Scheduler 
+# Work Day Scheduler
 
-## Description 
-A simple calendar application that allows the user to save events for each hour of the day. This app will run in the browser and features dynamically updated HTML and CSS powered by jQuery. The [Moment.js](https://momentjs.com/) library has been used to work with dat and time. 
+A small, static work-day planner for notes from 9 AM through 5 PM. Time blocks show whether each hour is past, current, or upcoming, based on your device’s local time.
 
-## Table of Contents 
+## Run it
 
-* [Installation](#installation)
-* [Usage](#usage)
-* [Credits](#credits)
-* [License](#license)
+No installation or build step is needed. Download or clone this repository and open `index.html` in a current browser. The app uses plain HTML, CSS, and JavaScript and does not load third-party services.
 
+## Use it
 
-## Installation
+Type a note into an hour’s text area and select **Save**. Saved notes stay in that browser’s local storage on that device; they are not synced or backed up. Clearing browser data or switching browsers/devices can remove or hide them.
 
-This projec is an inetrenet-based app that runs inside the browser so you don't need to install anything. All you need is an internet browser to run the app. To see the app in action click here: https://mohammad-pishdar.github.io/Work-Day-Scheduler/
+Existing schedules stored under `timeBlockNotes` keep their original array format and are loaded without a migration. Saving a time block updates that block’s existing entry instead of adding another duplicate. If saved data cannot be read, the app reports the problem and disables saving rather than replacing it.
 
+## Demo
 
-## Usage 
+The previously listed GitHub Pages demo could not be verified: the published hostname did not resolve during this refresh. No live demo link is provided until it can be checked.
 
-When you first start the app, the current day is displayed at the top of the calendar. You are presented with time blocks for that day that include the standard 9am to 5pm business hours. Each time block is color coded to indicate whether it is in the past (gray), present (red) or future (green). You can enter an event by typing inside the selected time blocks and when you click the corresponding save button the text for that event will be saved on local storgae of your browser so even if you close and open the app again or hit the refresh button, you will still have access to your previous notes.  
+## Attribution
 
-![alt text](https://github.com/Mohammad-Pishdar/Work-Day-Scheduler/blob/master/record.gif)
+This is Mohammad Pishdar’s personal coding-bootcamp project. The original project credits instructor Toby Rahilly. The repository does not identify a specific course name.
 
+## Tests
 
-## Credits
+With Node.js installed, run:
 
-I would like to thank Toby Rahilly, my amazing instructor for his ongoing efforts to make his students more and more skilled by each passing day and for his patience with me.
+```sh
+node --test test/*.test.js
+```
 
 ## License
 
-You can see the license [here](https://github.com/Mohammad-Pishdar/Work-Day-Scheduler/blob/master/LICENSE).
-
-
-
-
-
-
+MIT. See [LICENSE](LICENSE).
